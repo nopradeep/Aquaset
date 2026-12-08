@@ -1,0 +1,8 @@
+# Source inspection
+Dashboard index.html:18,55–59: label-lake, label-scene, label-class, label-split, label-canvas, image-stage, label-coord, zoom in/out/reset, show-points, show-basemap, export-labels. RGB stretch only; no index layer. Browser storage alone initializes labels, not bundled hand_labels. Reads catch exceptions; writes do not. No per-point undo, delete or clear handler. Zoom/pan operate in CSS pixels; canvas bitmap scales by DPR. Floor((event − stage origin − offset)/scale) gives (col,row); markers use pixel centers. Marker filter = scene_id; replacement key = scene_id,row,col,split. Blob download aquasat-labels.json, aquasat-labels-v1, includes lake/date. Date change rebuilds option list before reading selectedIndex.
+ 
+model.py:14–39 loads all JSON, coerces integer coordinates, validates class range, defaults split to test but does not restrict split. run.py:54,110–115,188 groups by acquisition only, bounds checks without mask. model.py:64–77 sends holdout samples to test, reuses test as training if no training lakes. model.py:42–54 assigns sequential spectral candidates (later rule wins).
+ 
+fetch.py:37 lake_polygon(name,refresh=False); :88 search_items(geometry,start,end,limit); :97 _read_window(href,geom_geojson,target_profile=None); :115 fetch_scene(item,polygon,cache_key). No retrieval performed.
+ 
+tests/test_pipeline.py:15,24,31,40,49,56,62,72 cover indices, Otsu separation and guard, loader default, SCL/water mask, thresholds and RF shapes; not cross-lake identity, dashboard selection, export or geometry validation.

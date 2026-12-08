@@ -1,0 +1,7 @@
+Requested 2019-09-21 · S2A_43PGQ_20190921_0_L2A; selected 2019-03-30 · S2B_43PGQ_20190330_1_L2A
+Click: [{'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 52, 'col': 135, 'class': 'Open water', 'split': 'test'}]
+Sibling marker filter matches: 1
+After drag: [{'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 52, 'col': 135, 'class': 'Open water', 'split': 'test'}, {'lake': 'Varthur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 52, 'col': 96, 'class': 'Open water', 'split': 'test'}]
+Varthur Compare img: scenes/agara_2019-03-30.png
+1024: document width 1024
+390: document width 390

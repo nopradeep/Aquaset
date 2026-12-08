@@ -1,0 +1,41 @@
+{
+  "errors": [],
+  "warnings": [
+    "Agara <4 points",
+    "Algal bloom <5 points",
+    "Bellandur <4 points",
+    "Froth / foam <5 points",
+    "Hebbal <4 points",
+    "Kaikondrahalli <4 points",
+    "Madiwala <4 points",
+    "Open water <5 points",
+    "S2A_43PGQ_20190921_0_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Ulsoor', 'Varthur']",
+    "S2A_43PGQ_20210314_2_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Varthur']",
+    "S2B_43PGQ_20210518_0_L2A: legacy loader also targets ['Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Ulsoor', 'Varthur']",
+    "Sankey Tank <4 points",
+    "Turbid water <5 points",
+    "Ulsoor <4 points",
+    "Varthur <4 points",
+    "Water hyacinth <5 points"
+  ],
+  "exported": 4,
+  "per_lake": {
+    "Agara": 1,
+    "Ulsoor": 1,
+    "Sankey Tank": 2
+  },
+  "per_class": {
+    "Open water": 3,
+    "Algal bloom": 1
+  },
+  "per_window": {
+    "('Agara', '2021-05-18')": 1,
+    "('Ulsoor', '2021-03-14')": 1,
+    "('Sankey Tank', '2019-09-21')": 2
+  },
+  "confidence": {
+    "high": 3,
+    "medium": 1
+  },
+  "geometry": "Linear pixel-center mapping from geographic bounds; not an exact projected affine transform. Sub-pixel offsets possible."
+}

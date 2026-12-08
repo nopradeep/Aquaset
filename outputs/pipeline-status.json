@@ -1,0 +1,1073 @@
+{
+  "steps": [
+    {
+      "step": "OSM polygon: Bellandur",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Varthur",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Agara",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Madiwala",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Hebbal",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Ulsoor",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Sankey Tank",
+      "status": "complete"
+    },
+    {
+      "step": "OSM polygon: Kaikondrahalli",
+      "status": "complete"
+    },
+    {
+      "step": "Quarterly scene: Bellandur 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Bellandur 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Bellandur 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Varthur 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Varthur 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Varthur 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Agara 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Agara 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Agara 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Madiwala 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Madiwala 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Madiwala 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Hebbal 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Hebbal 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Hebbal 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Ulsoor 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Ulsoor 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Ulsoor 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Sankey Tank 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Sankey Tank 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Sankey Tank 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Kaikondrahalli 2021-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Kaikondrahalli 2025-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Quarterly scene: Kaikondrahalli 2026-Q3",
+      "status": "no-scene"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Bellandur 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Varthur 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Agara 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Madiwala 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Hebbal 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Ulsoor 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Sankey Tank 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2019-03-30",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2019-04-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2019-09-21",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2019-11-05",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2020-03-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2020-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2020-07-12",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2020-12-29",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2021-03-14",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2021-05-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2021-12-24",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2022-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2022-04-18",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2022-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2022-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2023-03-04",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2023-04-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2023-08-16",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2023-10-25",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2024-03-13",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2024-04-27",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2024-09-19",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2024-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2025-02-06",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2025-04-07",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2025-12-08",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2026-02-01",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2026-04-22",
+      "status": "complete"
+    },
+    {
+      "step": "Sentinel-2 scene: Kaikondrahalli 2026-11-23",
+      "status": "complete"
+    },
+    {
+      "step": "SCL mask + resample + inward clip + indices + MNDWI + thresholds",
+      "status": "complete"
+    },
+    {
+      "step": "Rule-seeded RF + lake hold-out",
+      "status": "complete"
+    },
+    {
+      "step": "Quarterly lake time series",
+      "status": "quarterly windows queried for 2019\u20132026; 232 clear scenes processed"
+    }
+  ],
+  "runtime_seconds": 537.8
+}

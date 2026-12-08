@@ -1,0 +1,12 @@
+DPR 1 zoom 1 target (10,20): {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 11, 'col': 21, 'class': 'Open water', 'split': 'test'}
+DPR 1 zoom 4 target (10,20): {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 10, 'col': 20, 'class': 'Open water', 'split': 'test'}
+DPR 1 zoom 8 target (10,20): {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 10, 'col': 20, 'class': 'Open water', 'split': 'test'}
+duplicate count before/after (2, 2)
+offline Esri naturalWidth 0
+DPR 2 zoom 1 target (10,20): {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 11, 'col': 21, 'class': 'Open water', 'split': 'test'}
+DPR 2 zoom 4 target (10,20): {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 10, 'col': 20, 'class': 'Open water', 'split': 'test'}
+DPR 2 zoom 8 target (10,20): {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 10, 'col': 20, 'class': 'Open water', 'split': 'test'}
+duplicate count before/after (2, 2)
+offline Esri naturalWidth 0
+simulated storage unavailable
+missing PNG naturalWidth 265

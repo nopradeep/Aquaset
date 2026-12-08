@@ -1,0 +1,17 @@
+('map', 1392)
+('trend-chart', 2396)
+('label-canvas', 15927)
+Historical map selected: 2019-03-30; hover tooltip display none
+Black pixel 98,293: {'lake': 'Bellandur', 'date': '2019-03-30', 'scene_id': 'S2B_43PGQ_20190330_1_L2A', 'row': 98, 'col': 293, 'class': 'Open water', 'split': 'test'}
+['label-scene', 'solid']
+['label-class', 'solid']
+['label-split', 'solid']
+['label-zoom-out', 'solid']
+['label-zoom-in', 'solid']
+['label-reset', 'solid']
+['show-points', 'solid']
+['export-labels', 'solid']
+['show-basemap', 'solid']
+['', 'none']
+['', 'solid']
+['', 'solid']

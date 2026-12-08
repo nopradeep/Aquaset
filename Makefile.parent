@@ -1,0 +1,15 @@
+UV_CACHE_DIR ?= /tmp/aquasat-uv-cache
+PY = aquasat/.venv/bin/python
+
+.PHONY: setup all quick test
+setup:
+	UV_CACHE_DIR=$(UV_CACHE_DIR) uv sync --project aquasat --extra dev
+
+all: setup
+	nice -n 10 env OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 $(PY) -m aquasat.run --all
+
+quick: setup
+	nice -n 10 env OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 $(PY) -m aquasat.run --quick
+
+test: setup
+	nice -n 10 env PYTHONPATH=aquasat OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 $(PY) -m pytest aquasat/tests -q

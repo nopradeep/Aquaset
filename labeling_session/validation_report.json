@@ -1,0 +1,24 @@
+{
+  "errors": [],
+  "warnings": [
+    "Agara <4 points",
+    "Algal bloom <5 points",
+    "Bellandur <4 points",
+    "Froth / foam <5 points",
+    "Hebbal <4 points",
+    "Kaikondrahalli <4 points",
+    "Madiwala <4 points",
+    "Open water <5 points",
+    "Sankey Tank <4 points",
+    "Turbid water <5 points",
+    "Ulsoor <4 points",
+    "Varthur <4 points",
+    "Water hyacinth <5 points"
+  ],
+  "exported": 0,
+  "per_lake": {},
+  "per_class": {},
+  "per_window": {},
+  "confidence": {},
+  "geometry": "Linear pixel-center mapping from geographic bounds; not an exact projected affine transform. Sub-pixel offsets possible."
+}

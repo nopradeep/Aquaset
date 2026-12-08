@@ -1,0 +1,1 @@
+First review exported medium-confidence ID 34 (Ulsoor): discoloration versus aquatic vegetation. Then inspect the 44 withheld rows in [review queue](uncertain_annotations.csv); no class is assigned to withheld points. Compare full window, crop and neighboring acquisition.

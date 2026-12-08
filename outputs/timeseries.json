@@ -1,0 +1,5573 @@
+{
+  "series": [
+    {
+      "lake": "Bellandur",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 477,
+        "surface_pct": 33.42676944639103
+      },
+      "Turbid water": {
+        "pixels": 47,
+        "surface_pct": 3.2936229852838124
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 856,
+        "surface_pct": 59.98598458304134
+      },
+      "Froth / foam": {
+        "pixels": 47,
+        "surface_pct": 3.2936229852838124
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 4334,
+        "surface_pct": 88.77509217533797
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 59,
+        "surface_pct": 1.2085210979106924
+      },
+      "Water hyacinth": {
+        "pixels": 318,
+        "surface_pct": 6.51372388365424
+      },
+      "Froth / foam": {
+        "pixels": 171,
+        "surface_pct": 3.502662843097091
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 3158,
+        "surface_pct": 45.86782861292665
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 339,
+        "surface_pct": 4.923747276688453
+      },
+      "Water hyacinth": {
+        "pixels": 3154,
+        "surface_pct": 45.80973129992738
+      },
+      "Froth / foam": {
+        "pixels": 234,
+        "surface_pct": 3.3986928104575163
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 713,
+        "surface_pct": 9.406332453825858
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 5416,
+        "surface_pct": 71.45118733509234
+      },
+      "Water hyacinth": {
+        "pixels": 1433,
+        "surface_pct": 18.905013192612138
+      },
+      "Froth / foam": {
+        "pixels": 18,
+        "surface_pct": 0.23746701846965698
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 1361,
+        "surface_pct": 54.158376442499005
+      },
+      "Turbid water": {
+        "pixels": 86,
+        "surface_pct": 3.4222045364106646
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 0.03979307600477517
+      },
+      "Water hyacinth": {
+        "pixels": 1050,
+        "surface_pct": 41.78272980501393
+      },
+      "Froth / foam": {
+        "pixels": 15,
+        "surface_pct": 0.5968961400716275
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 1427,
+        "surface_pct": 52.13737668980636
+      },
+      "Turbid water": {
+        "pixels": 22,
+        "surface_pct": 0.803799780781878
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1259,
+        "surface_pct": 45.99926927292656
+      },
+      "Froth / foam": {
+        "pixels": 29,
+        "surface_pct": 1.0595542564852027
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 964,
+        "surface_pct": 24.142248935637365
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 355,
+        "surface_pct": 8.890558477335336
+      },
+      "Water hyacinth": {
+        "pixels": 2674,
+        "surface_pct": 66.9671925870273
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 47,
+        "surface_pct": 1.4537581193937519
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 155,
+        "surface_pct": 4.794308691617693
+      },
+      "Water hyacinth": {
+        "pixels": 3031,
+        "surface_pct": 93.75193318898856
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 41,
+        "surface_pct": 70.6896551724138
+      },
+      "Turbid water": {
+        "pixels": 1,
+        "surface_pct": 1.7241379310344827
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 1.7241379310344827
+      },
+      "Water hyacinth": {
+        "pixels": 6,
+        "surface_pct": 10.344827586206897
+      },
+      "Froth / foam": {
+        "pixels": 9,
+        "surface_pct": 15.517241379310345
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 166,
+        "surface_pct": 8.52593733949666
+      },
+      "Turbid water": {
+        "pixels": 1,
+        "surface_pct": 0.05136106831022085
+      },
+      "Algal bloom": {
+        "pixels": 489,
+        "surface_pct": 25.115562403697997
+      },
+      "Water hyacinth": {
+        "pixels": 1248,
+        "surface_pct": 64.09861325115563
+      },
+      "Froth / foam": {
+        "pixels": 43,
+        "surface_pct": 2.2085259373394965
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 1902,
+        "surface_pct": 57.53176043557169
+      },
+      "Turbid water": {
+        "pixels": 95,
+        "surface_pct": 2.8735632183908044
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1278,
+        "surface_pct": 38.65698729582577
+      },
+      "Froth / foam": {
+        "pixels": 31,
+        "surface_pct": 0.9376890502117362
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 198,
+        "surface_pct": 26.720647773279353
+      },
+      "Turbid water": {
+        "pixels": 105,
+        "surface_pct": 14.17004048582996
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 413,
+        "surface_pct": 55.73549257759784
+      },
+      "Froth / foam": {
+        "pixels": 25,
+        "surface_pct": 3.3738191632928474
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 351,
+        "surface_pct": 30.789473684210527
+      },
+      "Turbid water": {
+        "pixels": 306,
+        "surface_pct": 26.842105263157894
+      },
+      "Algal bloom": {
+        "pixels": 7,
+        "surface_pct": 0.6140350877192983
+      },
+      "Water hyacinth": {
+        "pixels": 410,
+        "surface_pct": 35.96491228070175
+      },
+      "Froth / foam": {
+        "pixels": 66,
+        "surface_pct": 5.7894736842105265
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 9553,
+        "surface_pct": 85.86194499370843
+      },
+      "Turbid water": {
+        "pixels": 9,
+        "surface_pct": 0.08089160524896638
+      },
+      "Algal bloom": {
+        "pixels": 4,
+        "surface_pct": 0.03595182455509617
+      },
+      "Water hyacinth": {
+        "pixels": 990,
+        "surface_pct": 8.898076577386302
+      },
+      "Froth / foam": {
+        "pixels": 570,
+        "surface_pct": 5.123134999101205
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 3355,
+        "surface_pct": 44.49012067365071
+      },
+      "Turbid water": {
+        "pixels": 475,
+        "surface_pct": 6.298899350218804
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3345,
+        "surface_pct": 44.35751226627768
+      },
+      "Froth / foam": {
+        "pixels": 366,
+        "surface_pct": 4.853467709852804
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 840,
+        "surface_pct": 67.46987951807229
+      },
+      "Turbid water": {
+        "pixels": 112,
+        "surface_pct": 8.995983935742972
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 0.08032128514056225
+      },
+      "Water hyacinth": {
+        "pixels": 254,
+        "surface_pct": 20.401606425702813
+      },
+      "Froth / foam": {
+        "pixels": 38,
+        "surface_pct": 3.0522088353413657
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 173,
+        "surface_pct": 27.1585557299843
+      },
+      "Turbid water": {
+        "pixels": 205,
+        "surface_pct": 32.18210361067504
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 214,
+        "surface_pct": 33.59497645211931
+      },
+      "Froth / foam": {
+        "pixels": 45,
+        "surface_pct": 7.06436420722135
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 334,
+        "surface_pct": 13.489499192245557
+      },
+      "Turbid water": {
+        "pixels": 711,
+        "surface_pct": 28.7156704361874
+      },
+      "Algal bloom": {
+        "pixels": 18,
+        "surface_pct": 0.7269789983844911
+      },
+      "Water hyacinth": {
+        "pixels": 1371,
+        "surface_pct": 55.37156704361874
+      },
+      "Froth / foam": {
+        "pixels": 42,
+        "surface_pct": 1.6962843295638126
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 465,
+        "surface_pct": 13.342898134863702
+      },
+      "Turbid water": {
+        "pixels": 671,
+        "surface_pct": 19.253945480631277
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 0.05738880918220947
+      },
+      "Water hyacinth": {
+        "pixels": 2197,
+        "surface_pct": 63.0416068866571
+      },
+      "Froth / foam": {
+        "pixels": 150,
+        "surface_pct": 4.30416068866571
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 4,
+        "surface_pct": 1.0526315789473684
+      },
+      "Turbid water": {
+        "pixels": 71,
+        "surface_pct": 18.68421052631579
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 0.5263157894736842
+      },
+      "Water hyacinth": {
+        "pixels": 289,
+        "surface_pct": 76.05263157894737
+      },
+      "Froth / foam": {
+        "pixels": 14,
+        "surface_pct": 3.6842105263157894
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 62,
+        "surface_pct": 12.627291242362526
+      },
+      "Turbid water": {
+        "pixels": 142,
+        "surface_pct": 28.920570264765786
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 0.4073319755600815
+      },
+      "Water hyacinth": {
+        "pixels": 266,
+        "surface_pct": 54.175152749490834
+      },
+      "Froth / foam": {
+        "pixels": 19,
+        "surface_pct": 3.869653767820774
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 689,
+        "surface_pct": 11.804008908685969
+      },
+      "Turbid water": {
+        "pixels": 474,
+        "surface_pct": 8.120609902347097
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 0.01713208840157615
+      },
+      "Water hyacinth": {
+        "pixels": 4529,
+        "surface_pct": 77.59122837073839
+      },
+      "Froth / foam": {
+        "pixels": 144,
+        "surface_pct": 2.4670207298269657
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 873,
+        "surface_pct": 8.097579074297375
+      },
+      "Turbid water": {
+        "pixels": 552,
+        "surface_pct": 5.12011872739078
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 9327,
+        "surface_pct": 86.51331045357574
+      },
+      "Froth / foam": {
+        "pixels": 29,
+        "surface_pct": 0.2689917447361098
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 658,
+        "surface_pct": 6.153558402693351
+      },
+      "Turbid water": {
+        "pixels": 341,
+        "surface_pct": 3.189002150939867
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 9678,
+        "surface_pct": 90.5078088469092
+      },
+      "Froth / foam": {
+        "pixels": 16,
+        "surface_pct": 0.14963059945758908
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 311,
+        "surface_pct": 7.202408522464104
+      },
+      "Turbid water": {
+        "pixels": 331,
+        "surface_pct": 7.665585919407133
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3651,
+        "surface_pct": 84.55303381194997
+      },
+      "Froth / foam": {
+        "pixels": 25,
+        "surface_pct": 0.5789717461787864
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 1274,
+        "surface_pct": 14.012318521777386
+      },
+      "Turbid water": {
+        "pixels": 239,
+        "surface_pct": 2.6286845578530578
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 7528,
+        "surface_pct": 82.79806423229212
+      },
+      "Froth / foam": {
+        "pixels": 51,
+        "surface_pct": 0.5609326880774307
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 541,
+        "surface_pct": 28.162415408641333
+      },
+      "Turbid water": {
+        "pixels": 318,
+        "surface_pct": 16.55387818844352
+      },
+      "Algal bloom": {
+        "pixels": 92,
+        "surface_pct": 4.7891723060905775
+      },
+      "Water hyacinth": {
+        "pixels": 659,
+        "surface_pct": 34.30504945340968
+      },
+      "Froth / foam": {
+        "pixels": 311,
+        "surface_pct": 16.18948464341489
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 161,
+        "surface_pct": 12.48062015503876
+      },
+      "Turbid water": {
+        "pixels": 305,
+        "surface_pct": 23.643410852713178
+      },
+      "Algal bloom": {
+        "pixels": 7,
+        "surface_pct": 0.5426356589147286
+      },
+      "Water hyacinth": {
+        "pixels": 758,
+        "surface_pct": 58.75968992248062
+      },
+      "Froth / foam": {
+        "pixels": 59,
+        "surface_pct": 4.573643410852713
+      }
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 1909,
+        "surface_pct": 15.426262626262627
+      },
+      "Turbid water": {
+        "pixels": 126,
+        "surface_pct": 1.018181818181818
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 10311,
+        "surface_pct": 83.32121212121213
+      },
+      "Froth / foam": {
+        "pixels": 29,
+        "surface_pct": 0.23434343434343435
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 274,
+        "surface_pct": 28.691099476439792
+      },
+      "Turbid water": {
+        "pixels": 70,
+        "surface_pct": 7.329842931937173
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 607,
+        "surface_pct": 63.56020942408377
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 0.418848167539267
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 1959,
+        "surface_pct": 77.55344418052256
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 88,
+        "surface_pct": 3.4837688044338875
+      },
+      "Water hyacinth": {
+        "pixels": 404,
+        "surface_pct": 15.99366587490103
+      },
+      "Froth / foam": {
+        "pixels": 75,
+        "surface_pct": 2.969121140142518
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 3471,
+        "surface_pct": 52.32137473620742
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 981,
+        "surface_pct": 14.78745854687971
+      },
+      "Water hyacinth": {
+        "pixels": 2173,
+        "surface_pct": 32.75550195960205
+      },
+      "Froth / foam": {
+        "pixels": 9,
+        "surface_pct": 0.13566475731082303
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 2078,
+        "surface_pct": 36.83744017018259
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 1000,
+        "surface_pct": 17.727353306151393
+      },
+      "Water hyacinth": {
+        "pixels": 2521,
+        "surface_pct": 44.69065768480766
+      },
+      "Froth / foam": {
+        "pixels": 42,
+        "surface_pct": 0.7445488388583584
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 14,
+        "surface_pct": 5.982905982905983
+      },
+      "Turbid water": {
+        "pixels": 68,
+        "surface_pct": 29.05982905982906
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 147,
+        "surface_pct": 62.82051282051282
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 2.1367521367521367
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 1.0256410256410255
+      },
+      "Turbid water": {
+        "pixels": 21,
+        "surface_pct": 10.76923076923077
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 172,
+        "surface_pct": 88.2051282051282
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 93,
+        "surface_pct": 22.962962962962962
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 42,
+        "surface_pct": 10.37037037037037
+      },
+      "Water hyacinth": {
+        "pixels": 268,
+        "surface_pct": 66.17283950617283
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 0.49382716049382713
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 59,
+        "surface_pct": 15.86021505376344
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 128,
+        "surface_pct": 34.40860215053763
+      },
+      "Water hyacinth": {
+        "pixels": 175,
+        "surface_pct": 47.043010752688176
+      },
+      "Froth / foam": {
+        "pixels": 10,
+        "surface_pct": 2.6881720430107525
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 3,
+        "surface_pct": 5.2631578947368425
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 33,
+        "surface_pct": 57.89473684210526
+      },
+      "Water hyacinth": {
+        "pixels": 14,
+        "surface_pct": 24.56140350877193
+      },
+      "Froth / foam": {
+        "pixels": 7,
+        "surface_pct": 12.280701754385966
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 1742,
+        "surface_pct": 39.50113378684807
+      },
+      "Turbid water": {
+        "pixels": 404,
+        "surface_pct": 9.160997732426305
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 2174,
+        "surface_pct": 49.297052154195015
+      },
+      "Froth / foam": {
+        "pixels": 90,
+        "surface_pct": 2.0408163265306123
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 100,
+        "surface_pct": 33.11258278145695
+      },
+      "Turbid water": {
+        "pixels": 70,
+        "surface_pct": 23.178807947019866
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 129,
+        "surface_pct": 42.71523178807947
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 0.9933774834437086
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 2,
+        "surface_pct": 100.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 3248,
+        "surface_pct": 73.00516970105642
+      },
+      "Turbid water": {
+        "pixels": 235,
+        "surface_pct": 5.282085861991459
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 760,
+        "surface_pct": 17.082490447291526
+      },
+      "Froth / foam": {
+        "pixels": 206,
+        "surface_pct": 4.630253989660598
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 1479,
+        "surface_pct": 47.13193116634799
+      },
+      "Turbid water": {
+        "pixels": 387,
+        "surface_pct": 12.332695984703633
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1135,
+        "surface_pct": 36.16953473550032
+      },
+      "Froth / foam": {
+        "pixels": 137,
+        "surface_pct": 4.365838113448056
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 205,
+        "surface_pct": 39.575289575289574
+      },
+      "Turbid water": {
+        "pixels": 181,
+        "surface_pct": 34.94208494208494
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 88,
+        "surface_pct": 16.98841698841699
+      },
+      "Froth / foam": {
+        "pixels": 44,
+        "surface_pct": 8.494208494208495
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 39,
+        "surface_pct": 33.91304347826087
+      },
+      "Turbid water": {
+        "pixels": 34,
+        "surface_pct": 29.565217391304348
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 13,
+        "surface_pct": 11.304347826086957
+      },
+      "Froth / foam": {
+        "pixels": 29,
+        "surface_pct": 25.217391304347824
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 43,
+        "surface_pct": 3.0345800988002822
+      },
+      "Turbid water": {
+        "pixels": 30,
+        "surface_pct": 2.117148906139732
+      },
+      "Algal bloom": {
+        "pixels": 117,
+        "surface_pct": 8.256880733944953
+      },
+      "Water hyacinth": {
+        "pixels": 1191,
+        "surface_pct": 84.05081157374735
+      },
+      "Froth / foam": {
+        "pixels": 36,
+        "surface_pct": 2.5405786873676783
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 2177,
+        "surface_pct": 37.41192644784327
+      },
+      "Turbid water": {
+        "pixels": 417,
+        "surface_pct": 7.166179755971816
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 2805,
+        "surface_pct": 48.20415879017013
+      },
+      "Froth / foam": {
+        "pixels": 420,
+        "surface_pct": 7.217735006014779
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 5,
+        "surface_pct": 0.35919540229885055
+      },
+      "Turbid water": {
+        "pixels": 186,
+        "surface_pct": 13.362068965517242
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 0.07183908045977011
+      },
+      "Water hyacinth": {
+        "pixels": 1196,
+        "surface_pct": 85.91954022988506
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 0.28735632183908044
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 759,
+        "surface_pct": 11.434166917746309
+      },
+      "Turbid water": {
+        "pixels": 47,
+        "surface_pct": 0.7080445917445014
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 5779,
+        "surface_pct": 87.05935522747815
+      },
+      "Froth / foam": {
+        "pixels": 53,
+        "surface_pct": 0.7984332630310335
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 396,
+        "surface_pct": 10.554371002132196
+      },
+      "Turbid water": {
+        "pixels": 6,
+        "surface_pct": 0.15991471215351813
+      },
+      "Algal bloom": {
+        "pixels": 7,
+        "surface_pct": 0.1865671641791045
+      },
+      "Water hyacinth": {
+        "pixels": 3244,
+        "surface_pct": 86.46055437100213
+      },
+      "Froth / foam": {
+        "pixels": 99,
+        "surface_pct": 2.638592750533049
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 424,
+        "surface_pct": 5.2631578947368425
+      },
+      "Turbid water": {
+        "pixels": 402,
+        "surface_pct": 4.990069513406157
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 7196,
+        "surface_pct": 89.32472691161867
+      },
+      "Froth / foam": {
+        "pixels": 34,
+        "surface_pct": 0.42204568023833167
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 251,
+        "surface_pct": 5.984740104911778
+      },
+      "Turbid water": {
+        "pixels": 51,
+        "surface_pct": 1.2160228898426324
+      },
+      "Algal bloom": {
+        "pixels": 5,
+        "surface_pct": 0.11921793037672866
+      },
+      "Water hyacinth": {
+        "pixels": 3834,
+        "surface_pct": 91.41630901287553
+      },
+      "Froth / foam": {
+        "pixels": 53,
+        "surface_pct": 1.2637100619933237
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 8,
+        "surface_pct": 0.546448087431694
+      },
+      "Turbid water": {
+        "pixels": 136,
+        "surface_pct": 9.289617486338798
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1298,
+        "surface_pct": 88.66120218579235
+      },
+      "Froth / foam": {
+        "pixels": 22,
+        "surface_pct": 1.5027322404371584
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 140,
+        "surface_pct": 4.766768811712632
+      },
+      "Turbid water": {
+        "pixels": 34,
+        "surface_pct": 1.1576438542730678
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 2736,
+        "surface_pct": 93.15628192032686
+      },
+      "Froth / foam": {
+        "pixels": 27,
+        "surface_pct": 0.9193054136874361
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 44,
+        "surface_pct": 3.3207547169811322
+      },
+      "Turbid water": {
+        "pixels": 106,
+        "surface_pct": 8.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1148,
+        "surface_pct": 86.64150943396227
+      },
+      "Froth / foam": {
+        "pixels": 27,
+        "surface_pct": 2.0377358490566038
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 0.10672358591248667
+      },
+      "Turbid water": {
+        "pixels": 176,
+        "surface_pct": 18.78335112059765
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 754,
+        "surface_pct": 80.46958377801494
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 0.6403415154749199
+      }
+    },
+    {
+      "lake": "Varthur",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 592,
+        "surface_pct": 14.474327628361857
+      },
+      "Turbid water": {
+        "pixels": 33,
+        "surface_pct": 0.8068459657701712
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3456,
+        "surface_pct": 84.49877750611248
+      },
+      "Froth / foam": {
+        "pixels": 9,
+        "surface_pct": 0.2200488997555012
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 7,
+        "surface_pct": 6.666666666666667
+      },
+      "Turbid water": {
+        "pixels": 16,
+        "surface_pct": 15.238095238095237
+      },
+      "Algal bloom": {
+        "pixels": 17,
+        "surface_pct": 16.19047619047619
+      },
+      "Water hyacinth": {
+        "pixels": 65,
+        "surface_pct": 61.904761904761905
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 876,
+        "surface_pct": 67.74941995359629
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 141,
+        "surface_pct": 10.904872389791183
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 276,
+        "surface_pct": 21.34570765661253
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 250,
+        "surface_pct": 46.64179104477612
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 120,
+        "surface_pct": 22.388059701492537
+      },
+      "Water hyacinth": {
+        "pixels": 107,
+        "surface_pct": 19.96268656716418
+      },
+      "Froth / foam": {
+        "pixels": 59,
+        "surface_pct": 11.007462686567164
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 458,
+        "surface_pct": 83.88278388278388
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 14,
+        "surface_pct": 2.5641025641025643
+      },
+      "Water hyacinth": {
+        "pixels": 33,
+        "surface_pct": 6.043956043956044
+      },
+      "Froth / foam": {
+        "pixels": 41,
+        "surface_pct": 7.509157509157509
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 133,
+        "surface_pct": 39.82035928143713
+      },
+      "Turbid water": {
+        "pixels": 55,
+        "surface_pct": 16.46706586826347
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 99,
+        "surface_pct": 29.64071856287425
+      },
+      "Froth / foam": {
+        "pixels": 47,
+        "surface_pct": 14.071856287425149
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 584,
+        "surface_pct": 65.39753639417694
+      },
+      "Turbid water": {
+        "pixels": 130,
+        "surface_pct": 14.557670772676373
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 115,
+        "surface_pct": 12.877939529675253
+      },
+      "Froth / foam": {
+        "pixels": 64,
+        "surface_pct": 7.166853303471445
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 11,
+        "surface_pct": 68.75
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 4,
+        "surface_pct": 25.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 6.25
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 12,
+        "surface_pct": 1.3904982618771726
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 760,
+        "surface_pct": 88.0648899188876
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 91,
+        "surface_pct": 10.544611819235225
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 124,
+        "surface_pct": 74.6987951807229
+      },
+      "Turbid water": {
+        "pixels": 7,
+        "surface_pct": 4.216867469879518
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 29,
+        "surface_pct": 17.46987951807229
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 3.6144578313253013
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 187,
+        "surface_pct": 65.6140350877193
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 66,
+        "surface_pct": 23.157894736842106
+      },
+      "Water hyacinth": {
+        "pixels": 4,
+        "surface_pct": 1.4035087719298245
+      },
+      "Froth / foam": {
+        "pixels": 28,
+        "surface_pct": 9.824561403508772
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 8,
+        "surface_pct": 5.095541401273885
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 149,
+        "surface_pct": 94.90445859872611
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 14.285714285714286
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 12,
+        "surface_pct": 85.71428571428571
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 52,
+        "surface_pct": 59.09090909090909
+      },
+      "Turbid water": {
+        "pixels": 14,
+        "surface_pct": 15.909090909090908
+      },
+      "Algal bloom": {
+        "pixels": 8,
+        "surface_pct": 9.090909090909092
+      },
+      "Water hyacinth": {
+        "pixels": 8,
+        "surface_pct": 9.090909090909092
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 6.818181818181818
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 364,
+        "surface_pct": 72.8
+      },
+      "Turbid water": {
+        "pixels": 86,
+        "surface_pct": 17.2
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 5,
+        "surface_pct": 1.0
+      },
+      "Froth / foam": {
+        "pixels": 45,
+        "surface_pct": 9.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 36,
+        "surface_pct": 44.44444444444444
+      },
+      "Turbid water": {
+        "pixels": 34,
+        "surface_pct": 41.97530864197531
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 9,
+        "surface_pct": 11.11111111111111
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 2.4691358024691357
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 55,
+        "surface_pct": 75.34246575342466
+      },
+      "Turbid water": {
+        "pixels": 14,
+        "surface_pct": 19.17808219178082
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 5.47945205479452
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 34,
+        "surface_pct": 50.0
+      },
+      "Turbid water": {
+        "pixels": 30,
+        "surface_pct": 44.11764705882353
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 1.4705882352941178
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 4.411764705882353
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 155,
+        "surface_pct": 65.12605042016807
+      },
+      "Turbid water": {
+        "pixels": 24,
+        "surface_pct": 10.084033613445378
+      },
+      "Algal bloom": {
+        "pixels": 3,
+        "surface_pct": 1.2605042016806722
+      },
+      "Water hyacinth": {
+        "pixels": 56,
+        "surface_pct": 23.529411764705884
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 23,
+        "surface_pct": 37.704918032786885
+      },
+      "Turbid water": {
+        "pixels": 21,
+        "surface_pct": 34.42622950819672
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 17,
+        "surface_pct": 27.868852459016395
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 3,
+        "surface_pct": 5.357142857142857
+      },
+      "Turbid water": {
+        "pixels": 27,
+        "surface_pct": 48.214285714285715
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 26,
+        "surface_pct": 46.42857142857143
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 927,
+        "surface_pct": 90.79333986287953
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 0.1958863858961802
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 7,
+        "surface_pct": 0.6856023506366308
+      },
+      "Froth / foam": {
+        "pixels": 85,
+        "surface_pct": 8.32517140058766
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 68,
+        "surface_pct": 62.96296296296296
+      },
+      "Turbid water": {
+        "pixels": 23,
+        "surface_pct": 21.296296296296298
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 9,
+        "surface_pct": 8.333333333333334
+      },
+      "Froth / foam": {
+        "pixels": 8,
+        "surface_pct": 7.407407407407407
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 77,
+        "surface_pct": 95.06172839506173
+      },
+      "Turbid water": {
+        "pixels": 4,
+        "surface_pct": 4.938271604938271
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 55,
+        "surface_pct": 93.22033898305085
+      },
+      "Turbid water": {
+        "pixels": 3,
+        "surface_pct": 5.084745762711864
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 1.694915254237288
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 21,
+        "surface_pct": 52.5
+      },
+      "Turbid water": {
+        "pixels": 15,
+        "surface_pct": 37.5
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 2.5
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 7.5
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 9,
+        "surface_pct": 34.61538461538461
+      },
+      "Turbid water": {
+        "pixels": 11,
+        "surface_pct": 42.30769230769231
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 6,
+        "surface_pct": 23.076923076923077
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 7,
+        "surface_pct": 43.75
+      },
+      "Turbid water": {
+        "pixels": 9,
+        "surface_pct": 56.25
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 84,
+        "surface_pct": 87.5
+      },
+      "Turbid water": {
+        "pixels": 5,
+        "surface_pct": 5.208333333333333
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 2,
+        "surface_pct": 2.0833333333333335
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 5.208333333333333
+      }
+    },
+    {
+      "lake": "Agara",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 56,
+        "surface_pct": 68.29268292682927
+      },
+      "Turbid water": {
+        "pixels": 21,
+        "surface_pct": 25.609756097560975
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 4,
+        "surface_pct": 4.878048780487805
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 1.2195121951219512
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 1.9047619047619047
+      },
+      "Turbid water": {
+        "pixels": 56,
+        "surface_pct": 53.333333333333336
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 42,
+        "surface_pct": 40.0
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 4.761904761904762
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 25,
+        "surface_pct": 0.5755064456721916
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 4015,
+        "surface_pct": 92.42633517495396
+      },
+      "Water hyacinth": {
+        "pixels": 5,
+        "surface_pct": 0.1151012891344383
+      },
+      "Froth / foam": {
+        "pixels": 299,
+        "surface_pct": 6.883057090239411
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 189,
+        "surface_pct": 4.930863553352466
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 3250,
+        "surface_pct": 84.78998173754239
+      },
+      "Water hyacinth": {
+        "pixels": 140,
+        "surface_pct": 3.652491521001826
+      },
+      "Froth / foam": {
+        "pixels": 254,
+        "surface_pct": 6.626663188103313
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 4115,
+        "surface_pct": 93.37417744497391
+      },
+      "Water hyacinth": {
+        "pixels": 31,
+        "surface_pct": 0.7034263671431813
+      },
+      "Froth / foam": {
+        "pixels": 261,
+        "surface_pct": 5.922396187882914
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 1111,
+        "surface_pct": 34.43893366398016
+      },
+      "Turbid water": {
+        "pixels": 83,
+        "surface_pct": 2.572845629262244
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 2032,
+        "surface_pct": 62.988220706757595
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 380,
+        "surface_pct": 18.774703557312254
+      },
+      "Turbid water": {
+        "pixels": 70,
+        "surface_pct": 3.458498023715415
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1562,
+        "surface_pct": 77.17391304347827
+      },
+      "Froth / foam": {
+        "pixels": 12,
+        "surface_pct": 0.5928853754940712
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 499,
+        "surface_pct": 46.41860465116279
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 256,
+        "surface_pct": 23.813953488372093
+      },
+      "Water hyacinth": {
+        "pixels": 306,
+        "surface_pct": 28.46511627906977
+      },
+      "Froth / foam": {
+        "pixels": 14,
+        "surface_pct": 1.302325581395349
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 166,
+        "surface_pct": 3.8739789964994165
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 3620,
+        "surface_pct": 84.48074679113185
+      },
+      "Water hyacinth": {
+        "pixels": 88,
+        "surface_pct": 2.0536756126021003
+      },
+      "Froth / foam": {
+        "pixels": 411,
+        "surface_pct": 9.591598599766629
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 53,
+        "surface_pct": 29.444444444444443
+      },
+      "Turbid water": {
+        "pixels": 75,
+        "surface_pct": 41.666666666666664
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 45,
+        "surface_pct": 25.0
+      },
+      "Froth / foam": {
+        "pixels": 7,
+        "surface_pct": 3.888888888888889
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 3907,
+        "surface_pct": 93.15689079637578
+      },
+      "Water hyacinth": {
+        "pixels": 258,
+        "surface_pct": 6.1516452074391985
+      },
+      "Froth / foam": {
+        "pixels": 29,
+        "surface_pct": 0.6914639961850262
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 184,
+        "surface_pct": 29.022082018927446
+      },
+      "Turbid water": {
+        "pixels": 77,
+        "surface_pct": 12.145110410094638
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 373,
+        "surface_pct": 58.83280757097792
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 19,
+        "surface_pct": 6.418918918918919
+      },
+      "Turbid water": {
+        "pixels": 118,
+        "surface_pct": 39.86486486486486
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 159,
+        "surface_pct": 53.71621621621622
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 53,
+        "surface_pct": 7.443820224719101
+      },
+      "Turbid water": {
+        "pixels": 325,
+        "surface_pct": 45.646067415730336
+      },
+      "Algal bloom": {
+        "pixels": 30,
+        "surface_pct": 4.213483146067416
+      },
+      "Water hyacinth": {
+        "pixels": 298,
+        "surface_pct": 41.853932584269664
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 0.8426966292134831
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 2791,
+        "surface_pct": 86.1153964825671
+      },
+      "Turbid water": {
+        "pixels": 4,
+        "surface_pct": 0.12341869793273681
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 185,
+        "surface_pct": 5.708114779389078
+      },
+      "Froth / foam": {
+        "pixels": 261,
+        "surface_pct": 8.053070040111077
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 465,
+        "surface_pct": 25.963149078726968
+      },
+      "Turbid water": {
+        "pixels": 20,
+        "surface_pct": 1.1166945840312674
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1306,
+        "surface_pct": 72.92015633724176
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 949,
+        "surface_pct": 52.89855072463768
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 0.11148272017837235
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 843,
+        "surface_pct": 46.98996655518395
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 432,
+        "surface_pct": 41.98250728862974
+      },
+      "Turbid water": {
+        "pixels": 77,
+        "surface_pct": 7.482993197278912
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 520,
+        "surface_pct": 50.53449951409135
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 70,
+        "surface_pct": 61.40350877192982
+      },
+      "Turbid water": {
+        "pixels": 11,
+        "surface_pct": 9.649122807017545
+      },
+      "Algal bloom": {
+        "pixels": 10,
+        "surface_pct": 8.771929824561404
+      },
+      "Water hyacinth": {
+        "pixels": 16,
+        "surface_pct": 14.035087719298245
+      },
+      "Froth / foam": {
+        "pixels": 7,
+        "surface_pct": 6.140350877192983
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 71,
+        "surface_pct": 26.69172932330827
+      },
+      "Turbid water": {
+        "pixels": 19,
+        "surface_pct": 7.142857142857143
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 176,
+        "surface_pct": 66.16541353383458
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 10,
+        "surface_pct": 58.8235294117647
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 6,
+        "surface_pct": 35.294117647058826
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 5.882352941176471
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 4488,
+        "surface_pct": 90.30181086519114
+      },
+      "Turbid water": {
+        "pixels": 7,
+        "surface_pct": 0.14084507042253522
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 12,
+        "surface_pct": 0.2414486921529175
+      },
+      "Froth / foam": {
+        "pixels": 463,
+        "surface_pct": 9.3158953722334
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 96,
+        "surface_pct": 35.55555555555556
+      },
+      "Turbid water": {
+        "pixels": 107,
+        "surface_pct": 39.629629629629626
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 61,
+        "surface_pct": 22.59259259259259
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 2.2222222222222223
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 79,
+        "surface_pct": 19.362745098039216
+      },
+      "Turbid water": {
+        "pixels": 73,
+        "surface_pct": 17.892156862745097
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 252,
+        "surface_pct": 61.76470588235294
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 0.9803921568627451
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 206,
+        "surface_pct": 41.86991869918699
+      },
+      "Turbid water": {
+        "pixels": 26,
+        "surface_pct": 5.284552845528455
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 260,
+        "surface_pct": 52.84552845528455
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 154,
+        "surface_pct": 17.26457399103139
+      },
+      "Turbid water": {
+        "pixels": 69,
+        "surface_pct": 7.73542600896861
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 667,
+        "surface_pct": 74.77578475336323
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 0.2242152466367713
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 213,
+        "surface_pct": 10.395314787701318
+      },
+      "Turbid water": {
+        "pixels": 1,
+        "surface_pct": 0.04880429477794046
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1835,
+        "surface_pct": 89.55588091752074
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 91,
+        "surface_pct": 6.345885634588563
+      },
+      "Turbid water": {
+        "pixels": 44,
+        "surface_pct": 3.0683403068340307
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1295,
+        "surface_pct": 90.3068340306834
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 0.2789400278940028
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 297,
+        "surface_pct": 7.563025210084033
+      },
+      "Turbid water": {
+        "pixels": 623,
+        "surface_pct": 15.864527629233512
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3006,
+        "surface_pct": 76.54698242933537
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 0.02546473134708429
+      }
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 2946,
+        "surface_pct": 44.82653682288497
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3626,
+        "surface_pct": 55.17346317711503
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 16,
+        "surface_pct": 41.02564102564103
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 5.128205128205129
+      },
+      "Water hyacinth": {
+        "pixels": 21,
+        "surface_pct": 53.84615384615385
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 2661,
+        "surface_pct": 85.89412524209168
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 37,
+        "surface_pct": 1.1943189154293092
+      },
+      "Water hyacinth": {
+        "pixels": 70,
+        "surface_pct": 2.2595222724338284
+      },
+      "Froth / foam": {
+        "pixels": 330,
+        "surface_pct": 10.652033570045191
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 2085,
+        "surface_pct": 74.06749555950266
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 280,
+        "surface_pct": 9.946714031971581
+      },
+      "Water hyacinth": {
+        "pixels": 64,
+        "surface_pct": 2.2735346358792183
+      },
+      "Froth / foam": {
+        "pixels": 386,
+        "surface_pct": 13.712255772646536
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 223,
+        "surface_pct": 7.969978556111508
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2207,
+        "surface_pct": 78.87776983559685
+      },
+      "Water hyacinth": {
+        "pixels": 182,
+        "surface_pct": 6.504646175839886
+      },
+      "Froth / foam": {
+        "pixels": 186,
+        "surface_pct": 6.647605432451751
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 31,
+        "surface_pct": 4.084321475625823
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 707,
+        "surface_pct": 93.14888010540184
+      },
+      "Froth / foam": {
+        "pixels": 21,
+        "surface_pct": 2.766798418972332
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 1,
+        "surface_pct": 0.15267175572519084
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 648,
+        "surface_pct": 98.93129770992367
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 0.916030534351145
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 1679,
+        "surface_pct": 77.124483233808
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 193,
+        "surface_pct": 8.865411116214975
+      },
+      "Water hyacinth": {
+        "pixels": 237,
+        "surface_pct": 10.886541111621497
+      },
+      "Froth / foam": {
+        "pixels": 68,
+        "surface_pct": 3.1235645383555353
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 1526,
+        "surface_pct": 76.41462193289935
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 32,
+        "surface_pct": 1.602403605408112
+      },
+      "Water hyacinth": {
+        "pixels": 212,
+        "surface_pct": 10.615923885828742
+      },
+      "Froth / foam": {
+        "pixels": 227,
+        "surface_pct": 11.367050575863797
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 6,
+        "surface_pct": 3.35195530726257
+      },
+      "Turbid water": {
+        "pixels": 62,
+        "surface_pct": 34.63687150837989
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 102,
+        "surface_pct": 56.98324022346369
+      },
+      "Froth / foam": {
+        "pixels": 9,
+        "surface_pct": 5.027932960893855
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 4,
+        "surface_pct": 0.13418316001341832
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2634,
+        "surface_pct": 88.35961086883596
+      },
+      "Water hyacinth": {
+        "pixels": 38,
+        "surface_pct": 1.274740020127474
+      },
+      "Froth / foam": {
+        "pixels": 305,
+        "surface_pct": 10.231465951023146
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 14,
+        "surface_pct": 4.57516339869281
+      },
+      "Turbid water": {
+        "pixels": 34,
+        "surface_pct": 11.11111111111111
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 255,
+        "surface_pct": 83.33333333333333
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 0.9803921568627451
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 0.8928571428571429
+      },
+      "Turbid water": {
+        "pixels": 19,
+        "surface_pct": 8.482142857142858
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 195,
+        "surface_pct": 87.05357142857143
+      },
+      "Froth / foam": {
+        "pixels": 8,
+        "surface_pct": 3.5714285714285716
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 73,
+        "surface_pct": 58.87096774193548
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 47,
+        "surface_pct": 37.903225806451616
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 3.225806451612903
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 261,
+        "surface_pct": 48.69402985074627
+      },
+      "Turbid water": {
+        "pixels": 189,
+        "surface_pct": 35.26119402985075
+      },
+      "Algal bloom": {
+        "pixels": 5,
+        "surface_pct": 0.9328358208955224
+      },
+      "Water hyacinth": {
+        "pixels": 68,
+        "surface_pct": 12.686567164179104
+      },
+      "Froth / foam": {
+        "pixels": 13,
+        "surface_pct": 2.425373134328358
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 59,
+        "surface_pct": 17.302052785923753
+      },
+      "Turbid water": {
+        "pixels": 36,
+        "surface_pct": 10.557184750733137
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 246,
+        "surface_pct": 72.14076246334311
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 7,
+        "surface_pct": 4.294478527607362
+      },
+      "Turbid water": {
+        "pixels": 38,
+        "surface_pct": 23.312883435582823
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 115,
+        "surface_pct": 70.5521472392638
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 1.8404907975460123
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 32,
+        "surface_pct": 59.25925925925926
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 19,
+        "surface_pct": 35.18518518518518
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 5.555555555555555
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 6,
+        "surface_pct": 24.0
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 8.0
+      },
+      "Water hyacinth": {
+        "pixels": 17,
+        "surface_pct": 68.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 6,
+        "surface_pct": 2.2988505747126435
+      },
+      "Turbid water": {
+        "pixels": 64,
+        "surface_pct": 24.521072796934867
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 191,
+        "surface_pct": 73.1800766283525
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 8,
+        "surface_pct": 50.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 8,
+        "surface_pct": 50.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 26,
+        "surface_pct": 15.028901734104046
+      },
+      "Turbid water": {
+        "pixels": 128,
+        "surface_pct": 73.98843930635839
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 17,
+        "surface_pct": 9.826589595375722
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 1.1560693641618498
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 0.8403361344537815
+      },
+      "Turbid water": {
+        "pixels": 49,
+        "surface_pct": 41.1764705882353
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 69,
+        "surface_pct": 57.983193277310924
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 12,
+        "surface_pct": 5.660377358490566
+      },
+      "Turbid water": {
+        "pixels": 37,
+        "surface_pct": 17.452830188679247
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 163,
+        "surface_pct": 76.88679245283019
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 13,
+        "surface_pct": 6.280193236714976
+      },
+      "Turbid water": {
+        "pixels": 31,
+        "surface_pct": 14.97584541062802
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 163,
+        "surface_pct": 78.74396135265701
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 26,
+        "surface_pct": 66.66666666666667
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 13,
+        "surface_pct": 33.333333333333336
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 262,
+        "surface_pct": 60.091743119266056
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 0.45871559633027525
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 172,
+        "surface_pct": 39.44954128440367
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 39,
+        "surface_pct": 13.978494623655914
+      },
+      "Turbid water": {
+        "pixels": 86,
+        "surface_pct": 30.82437275985663
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 145,
+        "surface_pct": 51.971326164874554
+      },
+      "Froth / foam": {
+        "pixels": 9,
+        "surface_pct": 3.225806451612903
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 17,
+        "surface_pct": 14.655172413793103
+      },
+      "Algal bloom": {
+        "pixels": 7,
+        "surface_pct": 6.0344827586206895
+      },
+      "Water hyacinth": {
+        "pixels": 92,
+        "surface_pct": 79.3103448275862
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 455,
+        "surface_pct": 47.00413223140496
+      },
+      "Turbid water": {
+        "pixels": 38,
+        "surface_pct": 3.925619834710744
+      },
+      "Algal bloom": {
+        "pixels": 37,
+        "surface_pct": 3.822314049586777
+      },
+      "Water hyacinth": {
+        "pixels": 326,
+        "surface_pct": 33.67768595041322
+      },
+      "Froth / foam": {
+        "pixels": 112,
+        "surface_pct": 11.570247933884298
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 35,
+        "surface_pct": 94.5945945945946
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 2.7027027027027026
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 2.7027027027027026
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2305,
+        "surface_pct": 89.1337973704563
+      },
+      "Water hyacinth": {
+        "pixels": 20,
+        "surface_pct": 0.7733952049497294
+      },
+      "Froth / foam": {
+        "pixels": 261,
+        "surface_pct": 10.092807424593968
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 831,
+        "surface_pct": 47.02886247877759
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 725,
+        "surface_pct": 41.029994340690436
+      },
+      "Water hyacinth": {
+        "pixels": 41,
+        "surface_pct": 2.320316921335597
+      },
+      "Froth / foam": {
+        "pixels": 170,
+        "surface_pct": 9.620826259196377
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 0.0730727073438071
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2499,
+        "surface_pct": 91.30434782608695
+      },
+      "Water hyacinth": {
+        "pixels": 194,
+        "surface_pct": 7.088052612349288
+      },
+      "Froth / foam": {
+        "pixels": 42,
+        "surface_pct": 1.5345268542199488
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 6.451612903225806
+      },
+      "Turbid water": {
+        "pixels": 26,
+        "surface_pct": 83.87096774193549
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3,
+        "surface_pct": 9.67741935483871
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 5.555555555555555
+      },
+      "Turbid water": {
+        "pixels": 16,
+        "surface_pct": 88.88888888888889
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 5.555555555555555
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 10,
+        "surface_pct": 0.36818851251840945
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2398,
+        "surface_pct": 88.29160530191459
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 0.036818851251840944
+      },
+      "Froth / foam": {
+        "pixels": 307,
+        "surface_pct": 11.30338733431517
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 5,
+        "surface_pct": 0.17959770114942528
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2461,
+        "surface_pct": 88.39798850574712
+      },
+      "Water hyacinth": {
+        "pixels": 6,
+        "surface_pct": 0.21551724137931033
+      },
+      "Froth / foam": {
+        "pixels": 312,
+        "surface_pct": 11.206896551724139
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 9,
+        "surface_pct": 64.28571428571429
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 3,
+        "surface_pct": 21.428571428571427
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 14.285714285714286
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2507,
+        "surface_pct": 93.23168464113053
+      },
+      "Water hyacinth": {
+        "pixels": 23,
+        "surface_pct": 0.8553365563406471
+      },
+      "Froth / foam": {
+        "pixels": 159,
+        "surface_pct": 5.912978802528821
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 7,
+        "surface_pct": 87.5
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 12.5
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 14.285714285714286
+      },
+      "Turbid water": {
+        "pixels": 5,
+        "surface_pct": 71.42857142857143
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 14.285714285714286
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 33.333333333333336
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 16.666666666666668
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 50.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 127,
+        "surface_pct": 70.94972067039106
+      },
+      "Turbid water": {
+        "pixels": 15,
+        "surface_pct": 8.379888268156424
+      },
+      "Algal bloom": {
+        "pixels": 10,
+        "surface_pct": 5.58659217877095
+      },
+      "Water hyacinth": {
+        "pixels": 23,
+        "surface_pct": 12.849162011173185
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 2.2346368715083798
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 7,
+        "surface_pct": 53.84615384615385
+      },
+      "Turbid water": {
+        "pixels": 5,
+        "surface_pct": 38.46153846153846
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 7.6923076923076925
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 9,
+        "surface_pct": 45.0
+      },
+      "Turbid water": {
+        "pixels": 10,
+        "surface_pct": 50.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 5.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 13,
+        "surface_pct": 68.42105263157895
+      },
+      "Turbid water": {
+        "pixels": 6,
+        "surface_pct": 31.57894736842105
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 10.526315789473685
+      },
+      "Turbid water": {
+        "pixels": 1,
+        "surface_pct": 5.2631578947368425
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 10.526315789473685
+      },
+      "Water hyacinth": {
+        "pixels": 14,
+        "surface_pct": 73.6842105263158
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 6,
+        "surface_pct": 75.0
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 25.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 11.11111111111111
+      },
+      "Turbid water": {
+        "pixels": 3,
+        "surface_pct": 33.333333333333336
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 11.11111111111111
+      },
+      "Water hyacinth": {
+        "pixels": 3,
+        "surface_pct": 33.333333333333336
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 11.11111111111111
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 34,
+        "surface_pct": 73.91304347826087
+      },
+      "Turbid water": {
+        "pixels": 6,
+        "surface_pct": 13.043478260869565
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 4.3478260869565215
+      },
+      "Water hyacinth": {
+        "pixels": 3,
+        "surface_pct": 6.521739130434782
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 2.1739130434782608
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 6,
+        "surface_pct": 9.090909090909092
+      },
+      "Turbid water": {
+        "pixels": 5,
+        "surface_pct": 7.575757575757576
+      },
+      "Algal bloom": {
+        "pixels": 6,
+        "surface_pct": 9.090909090909092
+      },
+      "Water hyacinth": {
+        "pixels": 48,
+        "surface_pct": 72.72727272727273
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 1.5151515151515151
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 11.11111111111111
+      },
+      "Turbid water": {
+        "pixels": 8,
+        "surface_pct": 88.88888888888889
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 8,
+        "surface_pct": 57.142857142857146
+      },
+      "Turbid water": {
+        "pixels": 3,
+        "surface_pct": 21.428571428571427
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 21.428571428571427
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 20.0
+      },
+      "Turbid water": {
+        "pixels": 5,
+        "surface_pct": 50.0
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 10.0
+      },
+      "Water hyacinth": {
+        "pixels": 1,
+        "surface_pct": 10.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 10.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 11,
+        "surface_pct": 57.89473684210526
+      },
+      "Turbid water": {
+        "pixels": 4,
+        "surface_pct": 21.05263157894737
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 4,
+        "surface_pct": 21.05263157894737
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 4,
+        "surface_pct": 4.166666666666667
+      },
+      "Turbid water": {
+        "pixels": 12,
+        "surface_pct": 12.5
+      },
+      "Algal bloom": {
+        "pixels": 15,
+        "surface_pct": 15.625
+      },
+      "Water hyacinth": {
+        "pixels": 60,
+        "surface_pct": 62.5
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 5.208333333333333
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 1,
+        "surface_pct": 7.6923076923076925
+      },
+      "Water hyacinth": {
+        "pixels": 12,
+        "surface_pct": 92.3076923076923
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 4,
+        "surface_pct": 2.985074626865672
+      },
+      "Turbid water": {
+        "pixels": 55,
+        "surface_pct": 41.04477611940298
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 73,
+        "surface_pct": 54.47761194029851
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 1.492537313432836
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 3,
+        "surface_pct": 100.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 162,
+        "surface_pct": 90.50279329608938
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 17,
+        "surface_pct": 9.497206703910615
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 3,
+        "surface_pct": 1.6483516483516483
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 153,
+        "surface_pct": 84.06593406593407
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 26,
+        "surface_pct": 14.285714285714286
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 64,
+        "surface_pct": 36.15819209039548
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 113,
+        "surface_pct": 63.84180790960452
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 11,
+        "surface_pct": 91.66666666666667
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 8.333333333333334
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 4,
+        "surface_pct": 100.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 13,
+        "surface_pct": 61.904761904761905
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 4,
+        "surface_pct": 19.047619047619047
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 19.047619047619047
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 11,
+        "surface_pct": 2.0146520146520146
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 450,
+        "surface_pct": 82.41758241758242
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 85,
+        "surface_pct": 15.567765567765568
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 77,
+        "surface_pct": 93.90243902439025
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 6.097560975609756
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 8,
+        "surface_pct": 2.2988505747126435
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 305,
+        "surface_pct": 87.64367816091954
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 35,
+        "surface_pct": 10.057471264367816
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 12,
+        "surface_pct": 92.3076923076923
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 7.6923076923076925
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 22,
+        "surface_pct": 88.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 3,
+        "surface_pct": 12.0
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 4,
+        "surface_pct": 10.81081081081081
+      },
+      "Turbid water": {
+        "pixels": 29,
+        "surface_pct": 78.37837837837837
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 10.81081081081081
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 605,
+        "surface_pct": 90.5688622754491
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 0.2994011976047904
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 61,
+        "surface_pct": 9.131736526946108
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 36,
+        "surface_pct": 94.73684210526316
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 5.2631578947368425
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 56,
+        "surface_pct": 87.5
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 8,
+        "surface_pct": 12.5
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 27,
+        "surface_pct": 81.81818181818181
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 6.0606060606060606
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 12.121212121212121
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 43,
+        "surface_pct": 55.84415584415584
+      },
+      "Turbid water": {
+        "pixels": 24,
+        "surface_pct": 31.16883116883117
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 10,
+        "surface_pct": 12.987012987012987
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 13,
+        "surface_pct": 92.85714285714286
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 7.142857142857143
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 89,
+        "surface_pct": 89.8989898989899
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 10,
+        "surface_pct": 10.1010101010101
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 11,
+        "surface_pct": 84.61538461538461
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 15.384615384615385
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 5,
+        "surface_pct": 100.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 8,
+        "surface_pct": 88.88888888888889
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 11.11111111111111
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 3,
+        "surface_pct": 75.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 25.0
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 12,
+        "surface_pct": 85.71428571428571
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 14.285714285714286
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 19,
+        "surface_pct": 90.47619047619048
+      },
+      "Turbid water": {
+        "pixels": 1,
+        "surface_pct": 4.761904761904762
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 4.761904761904762
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 26,
+        "surface_pct": 44.827586206896555
+      },
+      "Turbid water": {
+        "pixels": 26,
+        "surface_pct": 44.827586206896555
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 6,
+        "surface_pct": 10.344827586206897
+      }
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 50,
+        "surface_pct": 94.33962264150944
+      },
+      "Turbid water": {
+        "pixels": 3,
+        "surface_pct": 5.660377358490566
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2019-03-30",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 32,
+        "surface_pct": 36.36363636363637
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 43,
+        "surface_pct": 48.86363636363637
+      },
+      "Froth / foam": {
+        "pixels": 13,
+        "surface_pct": 14.772727272727273
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2019-04-04",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 162,
+        "surface_pct": 62.7906976744186
+      },
+      "Water hyacinth": {
+        "pixels": 96,
+        "surface_pct": 37.2093023255814
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2019-09-21",
+      "Open water": {
+        "pixels": 17,
+        "surface_pct": 40.476190476190474
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 7,
+        "surface_pct": 16.666666666666668
+      },
+      "Water hyacinth": {
+        "pixels": 8,
+        "surface_pct": 19.047619047619047
+      },
+      "Froth / foam": {
+        "pixels": 10,
+        "surface_pct": 23.80952380952381
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2019-11-05",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 170,
+        "surface_pct": 70.24793388429752
+      },
+      "Water hyacinth": {
+        "pixels": 72,
+        "surface_pct": 29.75206611570248
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-03-29",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 114,
+        "surface_pct": 41.45454545454545
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 161,
+        "surface_pct": 58.54545454545455
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-04-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 91,
+        "surface_pct": 35.826771653543304
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 163,
+        "surface_pct": 64.1732283464567
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-07-12",
+      "Open water": {
+        "pixels": 44,
+        "surface_pct": 15.068493150684931
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 176,
+        "surface_pct": 60.273972602739725
+      },
+      "Water hyacinth": {
+        "pixels": 51,
+        "surface_pct": 17.465753424657535
+      },
+      "Froth / foam": {
+        "pixels": 21,
+        "surface_pct": 7.191780821917808
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-12-29",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 159,
+        "surface_pct": 73.95348837209302
+      },
+      "Water hyacinth": {
+        "pixels": 56,
+        "surface_pct": 26.046511627906977
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2021-03-14",
+      "Open water": {
+        "pixels": 39,
+        "surface_pct": 19.11764705882353
+      },
+      "Turbid water": {
+        "pixels": 91,
+        "surface_pct": 44.6078431372549
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 67,
+        "surface_pct": 32.84313725490196
+      },
+      "Froth / foam": {
+        "pixels": 7,
+        "surface_pct": 3.4313725490196076
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2021-05-18",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 711,
+        "surface_pct": 97.79917469050893
+      },
+      "Water hyacinth": {
+        "pixels": 16,
+        "surface_pct": 2.200825309491059
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2021-12-24",
+      "Open water": {
+        "pixels": 42,
+        "surface_pct": 46.666666666666664
+      },
+      "Turbid water": {
+        "pixels": 23,
+        "surface_pct": 25.555555555555557
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 24,
+        "surface_pct": 26.666666666666668
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 1.1111111111111112
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2022-03-04",
+      "Open water": {
+        "pixels": 99,
+        "surface_pct": 52.94117647058823
+      },
+      "Turbid water": {
+        "pixels": 20,
+        "surface_pct": 10.695187165775401
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 54,
+        "surface_pct": 28.877005347593585
+      },
+      "Froth / foam": {
+        "pixels": 14,
+        "surface_pct": 7.4866310160427805
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2022-04-18",
+      "Open water": {
+        "pixels": 8,
+        "surface_pct": 4.1450777202072535
+      },
+      "Turbid water": {
+        "pixels": 36,
+        "surface_pct": 18.65284974093264
+      },
+      "Algal bloom": {
+        "pixels": 41,
+        "surface_pct": 21.243523316062177
+      },
+      "Water hyacinth": {
+        "pixels": 82,
+        "surface_pct": 42.487046632124354
+      },
+      "Froth / foam": {
+        "pixels": 26,
+        "surface_pct": 13.471502590673575
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2022-08-16",
+      "Open water": {
+        "pixels": 247,
+        "surface_pct": 58.66983372921615
+      },
+      "Turbid water": {
+        "pixels": 73,
+        "surface_pct": 17.339667458432302
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 41,
+        "surface_pct": 9.738717339667458
+      },
+      "Froth / foam": {
+        "pixels": 60,
+        "surface_pct": 14.251781472684085
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2022-10-25",
+      "Open water": {
+        "pixels": 34,
+        "surface_pct": 16.915422885572138
+      },
+      "Turbid water": {
+        "pixels": 71,
+        "surface_pct": 35.32338308457712
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 80,
+        "surface_pct": 39.80099502487562
+      },
+      "Froth / foam": {
+        "pixels": 16,
+        "surface_pct": 7.960199004975125
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2023-03-04",
+      "Open water": {
+        "pixels": 228,
+        "surface_pct": 67.2566371681416
+      },
+      "Turbid water": {
+        "pixels": 2,
+        "surface_pct": 0.5899705014749262
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 70,
+        "surface_pct": 20.64896755162242
+      },
+      "Froth / foam": {
+        "pixels": 39,
+        "surface_pct": 11.504424778761061
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2023-04-13",
+      "Open water": {
+        "pixels": 5,
+        "surface_pct": 4.8076923076923075
+      },
+      "Turbid water": {
+        "pixels": 67,
+        "surface_pct": 64.42307692307692
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 31,
+        "surface_pct": 29.807692307692307
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 0.9615384615384616
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2023-08-16",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 12,
+        "surface_pct": 46.15384615384615
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 6,
+        "surface_pct": 23.076923076923077
+      },
+      "Froth / foam": {
+        "pixels": 8,
+        "surface_pct": 30.76923076923077
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2023-10-25",
+      "Open water": {
+        "pixels": 34,
+        "surface_pct": 25.56390977443609
+      },
+      "Turbid water": {
+        "pixels": 32,
+        "surface_pct": 24.06015037593985
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 66,
+        "surface_pct": 49.62406015037594
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 0.7518796992481203
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2024-03-13",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 18,
+        "surface_pct": 36.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 27,
+        "surface_pct": 54.0
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 10.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2024-04-27",
+      "Open water": {
+        "pixels": 129,
+        "surface_pct": 56.33187772925764
+      },
+      "Turbid water": {
+        "pixels": 61,
+        "surface_pct": 26.637554585152838
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 35,
+        "surface_pct": 15.283842794759826
+      },
+      "Froth / foam": {
+        "pixels": 4,
+        "surface_pct": 1.7467248908296944
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2024-09-19",
+      "Open water": {
+        "pixels": 12,
+        "surface_pct": 10.619469026548673
+      },
+      "Turbid water": {
+        "pixels": 44,
+        "surface_pct": 38.93805309734513
+      },
+      "Algal bloom": {
+        "pixels": 9,
+        "surface_pct": 7.964601769911504
+      },
+      "Water hyacinth": {
+        "pixels": 37,
+        "surface_pct": 32.743362831858406
+      },
+      "Froth / foam": {
+        "pixels": 11,
+        "surface_pct": 9.734513274336283
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2024-12-08",
+      "Open water": {
+        "pixels": 18,
+        "surface_pct": 10.909090909090908
+      },
+      "Turbid water": {
+        "pixels": 35,
+        "surface_pct": 21.21212121212121
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 110,
+        "surface_pct": 66.66666666666667
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 1.2121212121212122
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2025-02-06",
+      "Open water": {
+        "pixels": 1,
+        "surface_pct": 1.9607843137254901
+      },
+      "Turbid water": {
+        "pixels": 12,
+        "surface_pct": 23.529411764705884
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 36,
+        "surface_pct": 70.58823529411765
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 3.9215686274509802
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2025-04-07",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 7,
+        "surface_pct": 22.580645161290324
+      },
+      "Algal bloom": {
+        "pixels": 2,
+        "surface_pct": 6.451612903225806
+      },
+      "Water hyacinth": {
+        "pixels": 21,
+        "surface_pct": 67.74193548387096
+      },
+      "Froth / foam": {
+        "pixels": 1,
+        "surface_pct": 3.225806451612903
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2025-12-08",
+      "Open water": {
+        "pixels": 2,
+        "surface_pct": 2.0408163265306123
+      },
+      "Turbid water": {
+        "pixels": 12,
+        "surface_pct": 12.244897959183673
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 84,
+        "surface_pct": 85.71428571428571
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2026-02-01",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 7,
+        "surface_pct": 15.555555555555555
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 33,
+        "surface_pct": 73.33333333333333
+      },
+      "Froth / foam": {
+        "pixels": 5,
+        "surface_pct": 11.11111111111111
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2026-04-22",
+      "Open water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Turbid water": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 7,
+        "surface_pct": 77.77777777777777
+      },
+      "Froth / foam": {
+        "pixels": 2,
+        "surface_pct": 22.22222222222222
+      }
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2026-11-23",
+      "Open water": {
+        "pixels": 20,
+        "surface_pct": 19.23076923076923
+      },
+      "Turbid water": {
+        "pixels": 26,
+        "surface_pct": 25.0
+      },
+      "Algal bloom": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      },
+      "Water hyacinth": {
+        "pixels": 58,
+        "surface_pct": 55.76923076923077
+      },
+      "Froth / foam": {
+        "pixels": 0,
+        "surface_pct": 0.0
+      }
+    }
+  ],
+  "sampling": "quarterly lake-window search, 2019\u20132026, <=30% scene cloud cover; missing quarters skipped"
+}

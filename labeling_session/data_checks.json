@@ -1,0 +1,470 @@
+{
+  "windows": 232,
+  "ids": 30,
+  "dates_per_lake": {
+    "Bellandur": 29,
+    "Varthur": 29,
+    "Agara": 29,
+    "Madiwala": 29,
+    "Hebbal": 29,
+    "Ulsoor": 29,
+    "Sankey Tank": 29,
+    "Kaikondrahalli": 29
+  },
+  "date_range": [
+    "2019-03-30",
+    "2026-11-23"
+  ],
+  "missing_quarters": [
+    [
+      2021,
+      3
+    ],
+    [
+      2025,
+      3
+    ],
+    [
+      2026,
+      3
+    ]
+  ],
+  "paths": {
+    "otsu": 174,
+    "FAI fallback (0.02)": 58
+  },
+  "low_water": [
+    [
+      "Varthur",
+      "2021-03-14",
+      0
+    ],
+    [
+      "Varthur",
+      "2022-04-18",
+      2
+    ],
+    [
+      "Agara",
+      "2020-07-12",
+      16
+    ],
+    [
+      "Agara",
+      "2022-03-04",
+      14
+    ],
+    [
+      "Agara",
+      "2026-02-01",
+      16
+    ],
+    [
+      "Madiwala",
+      "2024-03-13",
+      17
+    ],
+    [
+      "Hebbal",
+      "2024-03-13",
+      16
+    ],
+    [
+      "Ulsoor",
+      "2020-04-13",
+      18
+    ],
+    [
+      "Ulsoor",
+      "2021-03-14",
+      14
+    ],
+    [
+      "Ulsoor",
+      "2021-12-24",
+      8
+    ],
+    [
+      "Ulsoor",
+      "2022-03-04",
+      7
+    ],
+    [
+      "Ulsoor",
+      "2022-04-18",
+      6
+    ],
+    [
+      "Ulsoor",
+      "2022-10-25",
+      13
+    ],
+    [
+      "Ulsoor",
+      "2023-04-13",
+      19
+    ],
+    [
+      "Ulsoor",
+      "2023-08-16",
+      19
+    ],
+    [
+      "Ulsoor",
+      "2023-10-25",
+      8
+    ],
+    [
+      "Ulsoor",
+      "2024-03-13",
+      9
+    ],
+    [
+      "Ulsoor",
+      "2024-12-08",
+      9
+    ],
+    [
+      "Ulsoor",
+      "2025-02-06",
+      14
+    ],
+    [
+      "Ulsoor",
+      "2025-04-07",
+      10
+    ],
+    [
+      "Ulsoor",
+      "2025-12-08",
+      19
+    ],
+    [
+      "Ulsoor",
+      "2026-04-22",
+      13
+    ],
+    [
+      "Sankey Tank",
+      "2019-03-30",
+      3
+    ],
+    [
+      "Sankey Tank",
+      "2020-03-29",
+      12
+    ],
+    [
+      "Sankey Tank",
+      "2020-04-13",
+      4
+    ],
+    [
+      "Sankey Tank",
+      "2021-12-24",
+      13
+    ],
+    [
+      "Sankey Tank",
+      "2023-10-25",
+      14
+    ],
+    [
+      "Sankey Tank",
+      "2024-03-13",
+      0
+    ],
+    [
+      "Sankey Tank",
+      "2024-09-19",
+      13
+    ],
+    [
+      "Sankey Tank",
+      "2024-12-08",
+      5
+    ],
+    [
+      "Sankey Tank",
+      "2025-02-06",
+      9
+    ],
+    [
+      "Sankey Tank",
+      "2025-04-07",
+      4
+    ],
+    [
+      "Sankey Tank",
+      "2025-12-08",
+      14
+    ],
+    [
+      "Kaikondrahalli",
+      "2026-04-22",
+      9
+    ]
+  ],
+  "cloud_gt15": [
+    [
+      "Bellandur",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Bellandur",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Bellandur",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Bellandur",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Varthur",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Varthur",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Varthur",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Varthur",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Agara",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Agara",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Agara",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Agara",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Madiwala",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Madiwala",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Madiwala",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Madiwala",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Hebbal",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Hebbal",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Hebbal",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Hebbal",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Ulsoor",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Ulsoor",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Ulsoor",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Ulsoor",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Sankey Tank",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Sankey Tank",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Sankey Tank",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Sankey Tank",
+      "2023-08-16",
+      15.216291
+    ],
+    [
+      "Kaikondrahalli",
+      "2019-09-21",
+      25.515751
+    ],
+    [
+      "Kaikondrahalli",
+      "2020-07-12",
+      21.433003
+    ],
+    [
+      "Kaikondrahalli",
+      "2022-08-16",
+      17.360081
+    ],
+    [
+      "Kaikondrahalli",
+      "2023-08-16",
+      15.216291
+    ]
+  ],
+  "png_count": 232,
+  "dimension_errors": 0,
+  "weak_count_errors": 0,
+  "coverage_non100": [
+    [
+      "Varthur",
+      "2021-03-14"
+    ],
+    [
+      "Sankey Tank",
+      "2024-03-13"
+    ]
+  ],
+  "timeseries_matches": true,
+  "metrics_match": true,
+  "hotspots_match": true,
+  "hotspots": 1267,
+  "outlines": 8,
+  "overlay_count": 2712,
+  "overlay_dates": [
+    "2026-11-23"
+  ],
+  "geojson_overlay_dates": [
+    null
+  ],
+  "boundaries": [
+    {
+      "lake": "Bellandur",
+      "osm_polygon_area_ha": 315.36,
+      "reference_area_ha": 361.3,
+      "difference_pct": -12.7,
+      "reference_source": "https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue25/article1.htm",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Varthur",
+      "osm_polygon_area_ha": 154.32,
+      "reference_area_ha": 180.8,
+      "difference_pct": -14.6,
+      "reference_source": "https://wgbis.ces.iisc.ac.in/energy/water/paper/ETR116/sec2.html",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Agara",
+      "osm_polygon_area_ha": 26.76,
+      "reference_area_ha": 56.7,
+      "difference_pct": -52.8,
+      "reference_source": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Conservation_and_management_of_lakes___An_Indian_perspective_MoEF_2011.pdf",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Madiwala",
+      "osm_polygon_area_ha": 82.84,
+      "reference_area_ha": 114.2,
+      "difference_pct": -27.5,
+      "reference_source": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Conservation_and_management_of_lakes___An_Indian_perspective_MoEF_2011.pdf",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Hebbal",
+      "osm_polygon_area_ha": 45.34,
+      "reference_area_ha": 76.9,
+      "difference_pct": -41.0,
+      "reference_source": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Conservation_and_management_of_lakes___An_Indian_perspective_MoEF_2011.pdf",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Ulsoor",
+      "osm_polygon_area_ha": 37.87,
+      "reference_area_ha": 49.8,
+      "difference_pct": -23.9,
+      "reference_source": "https://prod-qt-images.s3.amazonaws.com/indiawaterportal/import/sites/default/files/iwp2/Conservation_and_management_of_lakes___An_Indian_perspective_MoEF_2011.pdf",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Sankey Tank",
+      "osm_polygon_area_ha": 12.48,
+      "reference_area_ha": 15.0,
+      "difference_pct": -16.8,
+      "reference_source": "https://indianexpress.com/article/cities/bangalore/bengaluru-sankey-lake-road-widening-project-8395775/lite/",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "osm_polygon_area_ha": 16.54,
+      "reference_area_ha": 19.4,
+      "difference_pct": -14.8,
+      "reference_source": "https://indianexpress.com/article/cities/bangalore/lakes-of-bengaluru-publicized-for-its-restoration-kaikondrahalli-lake-today-is-in-a-shambles-8157130/",
+      "boundary_source": "OpenStreetMap Nominatim geometry fallback"
+    }
+  ],
+  "proxy": {
+    "scene_count": 232,
+    "baseline_proxy_pixels": 1973,
+    "adaptive_proxy_pixels": 2796,
+    "baseline_wins": 45,
+    "adaptive_wins": 15,
+    "ties": 172,
+    "interpretation": "Same-scene weak open-water seed overlap proxy; not independently observed false positives."
+  }
+}

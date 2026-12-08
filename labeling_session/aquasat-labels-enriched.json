@@ -1,0 +1,6 @@
+{
+  "format": "aquasat-labels-v1",
+  "labels": [],
+  "README": "Sidecar for review only; do not place in labels/ until P0 scene-id fix.",
+  "provenance": "AI-assisted RGB review; no accepted labels."
+}

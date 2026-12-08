@@ -1,0 +1,12 @@
+AquaSat prototype
+
+Just to look: open dashboard/index.html in Chrome/Brave (works offline).
+Tabs: Overview, Lake map, Coverage & trends, Model & comparison, Label, Pipeline status.
+
+Labelling: Label pixels tab -> pick lake + scene -> pick class -> scroll to zoom, click a pixel. Do ~50 points,
+then "Export labels JSON" and send the file in the group.
+
+Explaining the project: EXPLAIN-SIMPLE.md (1 page).
+
+To run the code (optional, Linux/Mac with uv installed): from the folder above this one,
+use Makefile.parent as Makefile, then: make setup; make test; make quick (2 lakes, ~1 min, downloads data)

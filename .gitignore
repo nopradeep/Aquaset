@@ -1,0 +1,11 @@
+.venv/
+data/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+*.egg-info/
+labeling_session/deps/
+labeling_session/browser_profile/
+labeling_session/probes/profile/
+labeling_session/revised/production_profile/

@@ -1,0 +1,38 @@
+[
+  {
+    "lake": "Agara",
+    "date": "2021-05-18",
+    "scene_id": "S2B_43PGQ_20210518_0_L2A",
+    "row": 19,
+    "col": 23,
+    "class": "Open water",
+    "split": "test"
+  },
+  {
+    "lake": "Ulsoor",
+    "date": "2021-03-14",
+    "scene_id": "S2A_43PGQ_20210314_2_L2A",
+    "row": 49,
+    "col": 35,
+    "class": "Algal bloom",
+    "split": "test"
+  },
+  {
+    "lake": "Sankey Tank",
+    "date": "2019-09-21",
+    "scene_id": "S2A_43PGQ_20190921_0_L2A",
+    "row": 39,
+    "col": 15,
+    "class": "Open water",
+    "split": "test"
+  },
+  {
+    "lake": "Sankey Tank",
+    "date": "2019-09-21",
+    "scene_id": "S2A_43PGQ_20190921_0_L2A",
+    "row": 21,
+    "col": 13,
+    "class": "Open water",
+    "split": "test"
+  }
+]

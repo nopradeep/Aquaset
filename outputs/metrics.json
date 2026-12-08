@@ -1,0 +1,170 @@
+{
+  "holdout_lake": "Kaikondrahalli",
+  "label_basis": "spectral-rule pseudo-labels (not ground truth)",
+  "train_pixels": 271584,
+  "test_pixels": 5186,
+  "accuracy": 0.9398380254531431,
+  "macro_f1": 0.8165425791266792,
+  "classes": [
+    {
+      "class": "Open water",
+      "precision": 0.9877425944841676,
+      "recall": 0.8549955791335102,
+      "f1": 0.9165876777251185,
+      "support": 1131
+    },
+    {
+      "class": "Turbid water",
+      "precision": 0.9582392776523702,
+      "recall": 0.9702857142857143,
+      "f1": 0.9642248722316865,
+      "support": 875
+    },
+    {
+      "class": "Algal bloom",
+      "precision": 0.9582463465553236,
+      "recall": 0.9906474820143885,
+      "f1": 0.9741775733993633,
+      "support": 1390
+    },
+    {
+      "class": "Water hyacinth",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1635
+    },
+    {
+      "class": "Froth / foam",
+      "precision": 0.18473895582329317,
+      "recall": 0.2967741935483871,
+      "f1": 0.22772277227722773,
+      "support": 155
+    }
+  ],
+  "confusion_matrix": [
+    [
+      967,
+      0,
+      0,
+      0,
+      164
+    ],
+    [
+      0,
+      849,
+      0,
+      0,
+      26
+    ],
+    [
+      0,
+      0,
+      1377,
+      0,
+      13
+    ],
+    [
+      0,
+      0,
+      0,
+      1635,
+      0
+    ],
+    [
+      12,
+      37,
+      60,
+      0,
+      46
+    ]
+  ],
+  "feature_importance": [
+    {
+      "feature": "NDTI",
+      "importance": 0.17413078583476144
+    },
+    {
+      "feature": "NDCI",
+      "importance": 0.13984461098417192
+    },
+    {
+      "feature": "NDVI",
+      "importance": 0.13960156036672017
+    },
+    {
+      "feature": "B04",
+      "importance": 0.08276297894013436
+    },
+    {
+      "feature": "FAI",
+      "importance": 0.07589494655280367
+    },
+    {
+      "feature": "B03",
+      "importance": 0.06929704573241864
+    },
+    {
+      "feature": "FDI",
+      "importance": 0.0689703777615197
+    },
+    {
+      "feature": "B08",
+      "importance": 0.05195147315623992
+    },
+    {
+      "feature": "B02",
+      "importance": 0.04519544192978938
+    },
+    {
+      "feature": "B05",
+      "importance": 0.03782346172228211
+    },
+    {
+      "feature": "B8A",
+      "importance": 0.025717737458521305
+    },
+    {
+      "feature": "B12",
+      "importance": 0.02565559211146312
+    },
+    {
+      "feature": "B11",
+      "importance": 0.018458985712102454
+    },
+    {
+      "feature": "B07",
+      "importance": 0.01600680709746286
+    },
+    {
+      "feature": "B06",
+      "importance": 0.015144621673346173
+    },
+    {
+      "feature": "MNDWI",
+      "importance": 0.01354357296626276
+    }
+  ],
+  "hand_label_test": {
+    "n": 0,
+    "accuracy": null,
+    "macro_f1": null,
+    "basis": "No hand labels in labels/*.json; label exports default to split=test"
+  },
+  "hand_label_counts": {
+    "train": 0,
+    "test": 0
+  },
+  "candidate_proxy_comparison": {
+    "scene_count": 232,
+    "baseline_proxy_pixels": 1973,
+    "adaptive_proxy_pixels": 2796,
+    "baseline_wins": 45,
+    "adaptive_wins": 15,
+    "ties": 172,
+    "interpretation": "Same-scene weak open-water seed overlap proxy; not independently observed false positives."
+  },
+  "target_macro_f1": 0.75,
+  "target_fp_reduction_pct": 50,
+  "claim_status": "Exploratory weak-label consistency only; no hand-checked points or independent ground truth"
+}
