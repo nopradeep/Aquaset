@@ -1,4 +1,8 @@
-# Current result: 4 revised test labels
+# Latest export: 24 test points across eight lakes
+
+[Dashboard download](followup/aquasat-labels-YOUR_NAME-2026-12-08-RAW.json) ? [validation](followup/validation_report.md) ? [review ledger](followup/annotation_ledger.csv). Includes the previous four points; do not merge exports. 51 additional candidate locations inspected, 20 accepted, 31 withheld. Class counts: 18 open water, 5 algal bloom candidates, 1 turbid water, 0 foam or hyacinth. AI-assisted RGB interpretations only. No external group delivery made.
+
+# Earlier result: 4 revised test labels
 
 [Revised summary](revised/annotation_summary.md) ? [RAW dashboard export](revised/aquasat-labels-YOUR_NAME-2026-12-08-RAW.json) ? [enriched labels](revised/aquasat-labels-enriched.json) ? [ledger](revised/annotation_ledger.csv) ? [review queue](revised/uncertain_annotations.md) ? [validation](revised/validation_report.md) ? [corrected dashboard copy](revised/dashboard/index.html). RAW SHA256: b1dd73fd3a356fccaa3a61dc6b6d5adddda5d9d00f8c731123dd2984a70307e8.
 

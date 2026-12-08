@@ -1,0 +1,55 @@
+{
+  "errors": [],
+  "warnings": [
+    "Agara <4 points",
+    "Bellandur <4 points",
+    "Froth / foam <5 points",
+    "Hebbal <4 points",
+    "Kaikondrahalli <4 points",
+    "S2A_43PGQ_20190404_0_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Sankey Tank', 'Ulsoor', 'Varthur']",
+    "S2A_43PGQ_20190921_0_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Ulsoor', 'Varthur']",
+    "S2A_43PGQ_20210314_2_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Varthur']",
+    "S2B_43PGQ_20190330_1_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Ulsoor', 'Varthur']",
+    "S2B_43PGQ_20191105_0_L2A: legacy loader also targets ['Agara', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Ulsoor', 'Varthur']",
+    "S2B_43PGQ_20201229_0_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Madiwala', 'Sankey Tank', 'Ulsoor', 'Varthur']",
+    "S2B_43PGQ_20210518_0_L2A: legacy loader also targets ['Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Ulsoor', 'Varthur']",
+    "S2B_43PGQ_20240313_0_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Ulsoor']",
+    "S2B_43PGQ_20260201_0_L2A: legacy loader also targets ['Agara', 'Bellandur', 'Hebbal', 'Kaikondrahalli', 'Madiwala', 'Sankey Tank', 'Varthur']",
+    "Turbid water <5 points",
+    "Ulsoor <4 points",
+    "Varthur <4 points",
+    "Water hyacinth <5 points"
+  ],
+  "exported": 24,
+  "per_lake": {
+    "Agara": 3,
+    "Ulsoor": 3,
+    "Sankey Tank": 5,
+    "Bellandur": 3,
+    "Madiwala": 4,
+    "Kaikondrahalli": 3,
+    "Hebbal": 2,
+    "Varthur": 1
+  },
+  "per_class": {
+    "Open water": 18,
+    "Algal bloom": 5,
+    "Turbid water": 1
+  },
+  "per_window": {
+    "('Agara', '2021-05-18')": 3,
+    "('Ulsoor', '2021-03-14')": 1,
+    "('Sankey Tank', '2019-09-21')": 5,
+    "('Bellandur', '2019-11-05')": 3,
+    "('Madiwala', '2019-04-04')": 4,
+    "('Kaikondrahalli', '2020-12-29')": 3,
+    "('Hebbal', '2019-03-30')": 2,
+    "('Ulsoor', '2026-02-01')": 2,
+    "('Varthur', '2024-03-13')": 1
+  },
+  "confidence": {
+    "high": 18,
+    "medium": 6
+  },
+  "geometry": "Linear pixel-center mapping from geographic bounds; not an exact projected affine transform. Sub-pixel offsets possible."
+}

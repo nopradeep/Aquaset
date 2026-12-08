@@ -1,11 +1,8 @@
-﻿from prepare import *
+from prepare import *
 from scipy.ndimage import uniform_filter
 import shapely, shutil
 T=S/'revised';T.mkdir(exist_ok=True)
 for folder in ['dashboard','screenshots','crops','validation_overlays','contact_sheets']:(T/folder).mkdir(exist_ok=True)
-shutil.copytree(R/'dashboard',T/'dashboard',dirs_exist_ok=True)
-p=T/'dashboard/index.html';t=p.read_text(encoding='utf8')
-t=t.replace('function showLabelScene(){const rows=labelRows();','function showLabelScene(refreshDates=true){const rows=labelRows();if(refreshDates) ').replace("onchange=()=>{stretched=null;showLabelScene()};$('show-points')","onchange=()=>{stretched=null;showLabelScene(false)};$('show-points')").replace("x=>x.scene_id===$('compare-date').value","x=>x.lake===$('compare-lake').value&&x.scene_id===$('compare-date').value").replace('l=>l.scene_id===labelScene.scene_id','l=>l.lake===labelScene.lake&&l.date===labelScene.date&&l.scene_id===labelScene.scene_id').replace('z.scene_id===item.scene_id','z.lake===item.lake&&z.date===item.date&&z.scene_id===item.scene_id');p.write_text(t,encoding='utf8')
 used=set();rows=[];plan=[];sheet=Image.new('RGB',(750,18*126));draw=ImageDraw.Draw(sheet)
 for lake,counts in zip(D['lakes'],[[3,3,2],[3,3,2],[3,3],[3,3],[3,3],[3,2],[3,2],[3,3]]):
  scenes=[s for s in sc if s['lake']==lake];choices=[]

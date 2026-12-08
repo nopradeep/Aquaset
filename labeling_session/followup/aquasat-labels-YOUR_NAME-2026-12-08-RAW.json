@@ -1,0 +1,221 @@
+{
+  "format": "aquasat-labels-v1",
+  "labels": [
+    {
+      "lake": "Agara",
+      "date": "2021-05-18",
+      "scene_id": "S2B_43PGQ_20210518_0_L2A",
+      "row": 19,
+      "col": 23,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2021-03-14",
+      "scene_id": "S2A_43PGQ_20210314_2_L2A",
+      "row": 49,
+      "col": 35,
+      "class": "Algal bloom",
+      "split": "test"
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-09-21",
+      "scene_id": "S2A_43PGQ_20190921_0_L2A",
+      "row": 39,
+      "col": 15,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-09-21",
+      "scene_id": "S2A_43PGQ_20190921_0_L2A",
+      "row": 21,
+      "col": 13,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2019-11-05",
+      "scene_id": "S2B_43PGQ_20191105_0_L2A",
+      "row": 100,
+      "col": 312,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2019-11-05",
+      "scene_id": "S2B_43PGQ_20191105_0_L2A",
+      "row": 76,
+      "col": 334,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Bellandur",
+      "date": "2019-11-05",
+      "scene_id": "S2B_43PGQ_20191105_0_L2A",
+      "row": 112,
+      "col": 336,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-04-04",
+      "scene_id": "S2A_43PGQ_20190404_0_L2A",
+      "row": 68,
+      "col": 73,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-04-04",
+      "scene_id": "S2A_43PGQ_20190404_0_L2A",
+      "row": 46,
+      "col": 75,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-04-04",
+      "scene_id": "S2A_43PGQ_20190404_0_L2A",
+      "row": 58,
+      "col": 85,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Madiwala",
+      "date": "2019-04-04",
+      "scene_id": "S2A_43PGQ_20190404_0_L2A",
+      "row": 74,
+      "col": 59,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-12-29",
+      "scene_id": "S2B_43PGQ_20201229_0_L2A",
+      "row": 36,
+      "col": 29,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-12-29",
+      "scene_id": "S2B_43PGQ_20201229_0_L2A",
+      "row": 38,
+      "col": 21,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Kaikondrahalli",
+      "date": "2020-12-29",
+      "scene_id": "S2B_43PGQ_20201229_0_L2A",
+      "row": 38,
+      "col": 37,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Agara",
+      "date": "2021-05-18",
+      "scene_id": "S2B_43PGQ_20210518_0_L2A",
+      "row": 19,
+      "col": 44,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Agara",
+      "date": "2021-05-18",
+      "scene_id": "S2B_43PGQ_20210518_0_L2A",
+      "row": 19,
+      "col": 34,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-09-21",
+      "scene_id": "S2A_43PGQ_20190921_0_L2A",
+      "row": 17,
+      "col": 20,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-09-21",
+      "scene_id": "S2A_43PGQ_20190921_0_L2A",
+      "row": 13,
+      "col": 10,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Sankey Tank",
+      "date": "2019-09-21",
+      "scene_id": "S2A_43PGQ_20190921_0_L2A",
+      "row": 31,
+      "col": 20,
+      "class": "Open water",
+      "split": "test"
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2019-03-30",
+      "scene_id": "S2B_43PGQ_20190330_1_L2A",
+      "row": 51,
+      "col": 46,
+      "class": "Algal bloom",
+      "split": "test"
+    },
+    {
+      "lake": "Hebbal",
+      "date": "2019-03-30",
+      "scene_id": "S2B_43PGQ_20190330_1_L2A",
+      "row": 35,
+      "col": 58,
+      "class": "Algal bloom",
+      "split": "test"
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2026-02-01",
+      "scene_id": "S2B_43PGQ_20260201_0_L2A",
+      "row": 48,
+      "col": 35,
+      "class": "Algal bloom",
+      "split": "test"
+    },
+    {
+      "lake": "Ulsoor",
+      "date": "2026-02-01",
+      "scene_id": "S2B_43PGQ_20260201_0_L2A",
+      "row": 64,
+      "col": 55,
+      "class": "Algal bloom",
+      "split": "test"
+    },
+    {
+      "lake": "Varthur",
+      "date": "2024-03-13",
+      "scene_id": "S2B_43PGQ_20240313_0_L2A",
+      "row": 123,
+      "col": 101,
+      "class": "Turbid water",
+      "split": "test"
+    }
+  ]
+}
